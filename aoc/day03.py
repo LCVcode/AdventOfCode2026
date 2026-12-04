@@ -1,5 +1,3 @@
-
-
 def pairwise_walk(height, width, y_offset=0, x_offset=0):
     for y in range(height):
         for x in range(width):
